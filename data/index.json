@@ -1,5 +1,29 @@
 [
   {
+    "number": 3,
+    "date": "2026-11-05",
+    "title": "On Humility",
+    "description": "A reader reflects on true humility, which our culture often mistakes for humiliation, and offers an image of humility as soil that receives everything and turns it into new life. The reply follows that thread across many traditions, then turns to how emptying ourselves makes us full, so that humility becomes a way of lifting others up rather than lowering ourselves.",
+    "letter_images": [
+      "images/correspondence/003_2026-11-05/letter_p1.jpg",
+      "images/correspondence/003_2026-11-05/letter_p2.jpg"
+    ],
+    "letter_thumb": "images/correspondence/003_2026-11-05/letter_p1_thumb.jpg",
+    "reply_images": [
+      "images/correspondence/003_2026-11-05/reply_p1.jpg",
+      "images/correspondence/003_2026-11-05/reply_p2.jpg",
+      "images/correspondence/003_2026-11-05/reply_p3.jpg",
+      "images/correspondence/003_2026-11-05/reply_p4.jpg"
+    ],
+    "reply_thumb": "images/correspondence/003_2026-11-05/reply_p1_thumb.jpg",
+    "tags": [
+      "humility",
+      "ego",
+      "emptiness",
+      "compassion"
+    ]
+  },
+  {
     "number": 2,
     "date": "2026-10-15",
     "title": "So, What About the Flaws I Can't See?",
