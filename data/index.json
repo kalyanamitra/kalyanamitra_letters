@@ -21,7 +21,8 @@
       "ego",
       "emptiness",
       "compassion"
-    ]
+    ],
+    "text": "data/text/003.md"
   },
   {
     "number": 2,
@@ -45,7 +46,8 @@
       "blind spots",
       "self-reflection",
       "compassion"
-    ]
+    ],
+    "text": "data/text/002.md"
   },
   {
     "number": 1,
@@ -73,6 +75,7 @@
       "impermanence",
       "mystery",
       "gratitude"
-    ]
+    ],
+    "text": "data/text/001.md"
   }
 ]

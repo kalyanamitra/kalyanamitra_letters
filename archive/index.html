@@ -71,6 +71,19 @@ h1.km-title { font-size: 24pt; font-weight: 700; text-align: center; margin-bott
 .km-page { margin: 0 0 28px 0; }
 .km-page img { display: block; width: 100%; height: auto; border: 1px solid #e2e2e2; }
 .km-page .km-pagenum { font-size: 9pt; color: #888888; text-align: right; margin-top: 4px; letter-spacing: 0.04em; }
+.km-originals { display: flex; flex-wrap: wrap; gap: 24px 40px; margin: 0 0 8px 0; padding: 20px 0; border-top: 1px solid #e2e2e2; border-bottom: 1px solid #e2e2e2; }
+.km-originals h4 { font-size: 10pt; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; margin: 0 0 8px 0; }
+.km-originals .km-hint { flex-basis: 100%; font-size: 10pt; color: #666666; margin: -8px 0 0 0; }
+.km-thumbrow { display: flex; flex-wrap: wrap; gap: 8px; }
+.km-thumbrow a { display: block; width: 72px; color: #666666; text-decoration: none; font-size: 9pt; text-align: center; }
+.km-thumbrow img { display: block; width: 72px; aspect-ratio: 17 / 22; object-fit: cover; object-position: top; border: 1px solid #e2e2e2; margin-bottom: 3px; }
+.km-thumbrow a:hover img { border-color: #000000; }
+.km-text { max-width: 680px; font-size: 13pt; line-height: 1.7; }
+.km-text p { margin: 0 0 1.1em 0; }
+.km-text blockquote { margin: 0 0 1.1em 0; padding: 0 0 0 20px; border-left: 2px solid #e2e2e2; color: #333333; }
+.km-redacted { display: inline-block; background: #000000; width: 4.5em; height: 0.95em; vertical-align: -0.1em; }
+.km-text .km-sr { position: absolute; left: -9999px; }
+@media (max-width: 600px) { .km-text { font-size: 12pt; } .km-thumbrow a, .km-thumbrow img { width: 60px; } }
 </style>
 </head>
 <body class="km-page-container">
